@@ -31,6 +31,7 @@ const myfun = async() =>{
     console.log(res2)
     const res3 = await gettingMarks(res2.Subid)
     console.log(res3)
+    //console.log('xyz)
     
 }
 
